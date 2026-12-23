@@ -1,344 +1,162 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Preston Bueche | Actor, Comedian & Creator</title>
-  <meta
-    name="description"
-    content="Preston Bueche is a Michigan State University Advertising Management student, actor, comedian, creator, and builder based in East Lansing, Michigan."
-  />
-  <link rel="stylesheet" href="style.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f1e9">
+  <title>Preston Bueche — Actor, Comedian & Advertising</title>
+  <meta name="description" content="Preston Bueche: Michigan-based actor, comedian and Michigan State Advertising Management student. Watch the demo reel, explore advertising projects and download résumés.">
+  <meta property="og:title" content="Preston Bueche — Actor, Comedian & Advertising">
+  <meta property="og:description" content="Screen, stage and strategy. Acting reel, selected credits, advertising portfolio and contact.">
+  <meta property="og:url" content="https://preston-bueche.com/">
+  <meta property="og:image" content="https://preston-bueche.com/assets/images/headshot-000.jpg">
+  <link rel="canonical" href="https://preston-bueche.com/">
+  <link rel="stylesheet" href="style.css?v=20261222">
+  <script src="interaction.js?v=20261222" defer></script>
 </head>
-<body>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
   <header class="site-header">
-    <div class="container header-row">
-      <a class="logo" href="#top" aria-label="Preston Bueche home">PB</a>
-
-      <nav class="nav" aria-label="Primary navigation">
-        <a href="#about">About</a>
-        <a href="#reel">Demo Reel</a>
-        <a href="#performance">Performance</a>
-        <a href="#work">Work</a>
-        <a href="#links">Links</a>
-        <a href="#contact" class="btn btn-small">Contact</a>
+    <div class="site-progress" aria-hidden="true"><div id="progress"></div></div>
+    <div class="shell header-inner">
+      <a class="wordmark" href="#top" aria-label="Preston Bueche — home">PB<span>.</span></a>
+      <nav class="nav" id="site-nav" aria-label="Main navigation">
+        <a href="#performance">Acting</a>
+        <a href="#comedy">Comedy</a>
+        <a href="#work">Advertising</a>
+        <a href="#links">Résumés</a>
+        <a class="mobile-contact" href="#contact">Contact</a>
       </nav>
+      <div class="header-actions">
+        <button class="icon-button" id="search-open" aria-label="Search website" title="Search (Ctrl or Cmd + K)" hidden><span class="search-icon" aria-hidden="true"></span></button>
+        <button class="icon-button" id="theme-toggle" aria-label="Switch to dark theme" title="Switch color theme" hidden><span id="theme-icon" aria-hidden="true">☾</span></button>
+        <a class="button small header-contact" href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
+        <button class="icon-button menu-toggle" id="menu-toggle" aria-label="Open menu" aria-controls="site-nav" aria-expanded="false" hidden><span class="menu-lines" aria-hidden="true"></span></button>
+      </div>
     </div>
   </header>
 
-  <main id="top">
-    <section class="hero">
-      <div class="container hero-inner">
-        <div class="hero-card">
-          <p class="eyebrow">Michigan State University • East Lansing, MI</p>
-
-          <h1>
-            Preston Bueche
-            <span>Actor. Comedian. Creator.</span>
-          </h1>
-
-          <p class="hero-copy">
-            I’m an Advertising Management student at Michigan State building a career across
-            entertainment, comedy, content, and creative work. I act, write, perform, make things,
-            and occasionally convince myself coding is a reasonable hobby.
-          </p>
-
-          <div class="cta-row">
-            <a class="btn" href="#reel">Watch Demo Reel</a>
-            <a class="btn btn-ghost" href="#work">See my work</a>
-            <a class="btn btn-ghost" href="https://www.imdb.com/name/nm18472658/" target="_blank" rel="noopener">IMDb</a>
-            <a class="btn btn-ghost" href="assets/docs/Acting-Resume.pdf" target="_blank" rel="noopener">
-              Acting Resume
-            </a>
-            <a class="btn btn-ghost" href="assets/docs/Professional-Resume.pdf" target="_blank" rel="noopener">
-              Professional Resume
-            </a>
-          </div>
-
-          <div class="quick-facts" aria-label="Quick facts">
-            <div class="fact">
-              <span class="fact-label">Focus</span>
-              <span class="fact-value">Acting + Comedy + Creative</span>
-            </div>
-            <div class="fact">
-              <span class="fact-label">Studying</span>
-              <span class="fact-value">Advertising + Business</span>
-            </div>
-            <div class="fact">
-              <span class="fact-label">Building</span>
-              <span class="fact-value">Original projects + products</span>
-            </div>
-          </div>
+  <main id="main" tabindex="-1">
+    <section class="hero shell" id="about" aria-labelledby="home-title">
+      <div class="hero-content">
+        <p class="kicker"><span class="red-dot"></span> Michigan · Screen / Stage / Strategy</p>
+        <h1 id="home-title">Preston<br><i>Bueche<span>.</span></i></h1>
+        <p class="roles">Actor <span>·</span> Comedian <span>·</span> Advertising Management</p>
+        <p class="hero-copy">I tell stories on screen, find the funny on stage, and study what makes an audience pay attention.</p>
+        <div class="hero-actions">
+          <a class="button" href="#reel"><span class="play-small" aria-hidden="true">▶</span> Watch demo reel</a>
+          <a class="button outline" href="#work">Explore advertising <span aria-hidden="true">↗</span></a>
         </div>
-
-        <aside class="hero-photo card">
-          <div class="photo-frame">
-            <img class="preston-pic" src="assets/images/headshot-000.jpg" alt="Preston Bueche" />
-          </div>
-          <div class="photo-meta">
-            <span>Preston Bueche</span>
-            <span>Actor • Creator</span>
-          </div>
-        </aside>
+        <a class="underlink hero-resume" href="#links">View my résumés <span aria-hidden="true">↓</span></a>
       </div>
+      <figure class="hero-portrait">
+        <div class="portrait-image"><img src="assets/images/headshot-000.jpg" alt="Preston Bueche smiling in a patterned shirt against a blue-gray background" width="1365" height="2048" fetchpriority="high"></div>
+        <figcaption><span>Preston Bueche</span><a href="assets/images/headshot-000.jpg" target="_blank" rel="noopener">Full headshot ↗</a></figcaption>
+      </figure>
     </section>
 
-    <section class="section reel-section" id="reel">
-      <div class="container">
-        <div class="section-head split-head">
-          <div>
-            <p class="eyebrow">Demo Reel</p>
-            <h2>See the work.</h2>
-          </div>
-          <p class="section-intro">
-            Selected screen work showcasing comedy, character work, reactions, and on-camera performance.
-          </p>
-        </div>
+    <div class="credential-band"><div class="shell credential-inner">
+      <span><strong>Non-union</strong> actor</span><span><strong>Wink Talent</strong> &amp; <strong>Phoenix Talent</strong></span><span><strong>Michigan State University</strong> · Class of 2027 (expected)</span>
+    </div></div>
 
-        <div class="reel-card">
-          <div class="reel-video-wrap">
-            <video
-              class="demo-reel"
-              controls
-              playsinline
-              preload="metadata"
-              poster="assets/images/demo-reel-poster.jpg"
-              aria-label="Preston Bueche demo reel"
-            >
-              <source src="assets/video/Preston-Bueche-Demo-Reel.mp4" type="video/mp4" />
-              Your browser does not support HTML5 video.
+    <section class="section screen-section" id="performance" aria-labelledby="acting-title">
+      <div class="shell">
+        <div class="section-heading screen-heading">
+          <div><p class="kicker">Screen &amp; stage</p><h2 id="acting-title">The <i>performance.</i></h2></div>
+          <p>Film, theater, commercial and character-driven work. Represented by Wink Talent and Phoenix Talent.</p>
+        </div>
+        <div class="reel-layout" id="reel">
+          <div class="reel-frame">
+            <video id="demo-video" controls playsinline preload="metadata" poster="assets/images/demo-reel-poster.jpg" aria-label="Preston Bueche acting demo reel">
+              <source src="assets/video/Preston-Bueche-Demo-Reel.mp4" type="video/mp4">
+              Your browser does not support embedded video.
             </video>
+            <p class="video-error" id="video-error" role="status" hidden>Having trouble playing the reel? <a href="assets/video/Preston-Bueche-Demo-Reel.mp4">Open the video directly.</a></p>
+            <div class="reel-caption"><span><span class="red-dot"></span> Acting demo reel</span><span>1:49 · Selected screen work</span></div>
           </div>
-          <div class="reel-details">
-            <div>
-              <span class="reel-label">Preston Bueche</span>
-              <h3>Acting Demo Reel</h3>
-              <p>Film and short-form narrative work, including <em>Bowl Alone</em>.</p>
-            </div>
-            <div class="reel-meta" aria-label="Demo reel details">
-              <span>1:49</span>
-              <span>Film</span>
-              <span>Comedy</span>
-              <span>Character</span>
-            </div>
+          <div class="reel-aside">
+            <p class="kicker">Casting information</p>
+            <dl class="stats"><div><dt>Union status</dt><dd>Non-union</dd></div><div><dt>Height</dt><dd>5′ 8″</dd></div><div><dt>Hair / eyes</dt><dd>Brown / blue</dd></div><div><dt>Based in</dt><dd>Michigan</dd></div></dl>
+            <div class="stack-links"><a class="button light" href="assets/docs/Acting-Resume.pdf?v=20261222" target="_blank" rel="noopener">Acting résumé (PDF) <span>↗</span></a><a class="underlink" href="https://www.imdb.com/name/nm18472658/" target="_blank" rel="noopener">IMDb profile <span>↗</span></a></div>
           </div>
+        </div>
+        <div class="credits-wrap">
+          <h3>Selected credits</h3>
+          <div class="credits" role="list">
+            <article class="credit" id="bowling-alone" role="listitem"><div><span class="credit-type">Independent film</span><h4><a href="https://www.imdb.com/title/tt42335590/" target="_blank" rel="noopener">Bowling Alone ↗</a></h4></div><p>Wolf · Speaking role</p><p>Dir. Tim Wilson</p></article>
+            <article class="credit" id="all-my-sons" role="listitem"><div><span class="credit-type">Professional theater</span><h4>All My Sons</h4></div><p>Bert</p><p>Purple Rose Theatre Company</p></article>
+            <article class="credit" id="faygo" role="listitem"><div><span class="credit-type">Commercial / digital</span><h4>Faygo</h4></div><p>Featured talent</p><p>Social video &amp; photography</p></article>
+            <article class="credit" id="marlo" role="listitem"><div><span class="credit-type">Commercial / modeling</span><h4>Marlo Beauty School</h4></div><p>Featured hair model</p><p>Hair transformation · July 2026</p></article>
+            <article class="credit" id="batman" role="listitem"><div><span class="credit-type">University class project</span><h4>Batman Scene Recreation</h4></div><p>Batman · Lead</p><p>GVSU Theatre</p></article>
+            <article class="credit" id="wintermoon" role="listitem"><div><span class="credit-type">Short film</span><h4>Diabolical Wintermoon Mysticism</h4></div><p>Steve · Supporting</p><p>Dir. Dan Stewart / Triplefour Films</p></article>
+          </div>
+          <div class="screen-notes"><p><strong>Training:</strong> Character analysis with Eddie Ramos (The Modern Actor); choir and vocal performance.</p><p><strong>Special skills:</strong> Piano, guitar, stand-up, improv group experience, golf and baseball.</p></div>
         </div>
       </div>
     </section>
 
-    <section class="section" id="about">
-      <div class="container">
-        <div class="section-head split-head">
-          <div>
-            <p class="eyebrow">About</p>
-            <h2>A few lanes. One career.</h2>
-          </div>
-          <p class="section-intro">
-            My work sits at the intersection of performance, storytelling, advertising, and technology.
-            Different formats, same goal: make something people actually want to pay attention to.
-          </p>
-        </div>
+    <section class="comedy-section" id="comedy" aria-labelledby="comedy-title">
+      <div class="shell comedy-inner">
+        <div class="comedy-heading"><p class="kicker">Stand-up &amp; improv</p><h2 id="comedy-title">The<br><i>funny side.</i></h2></div>
+        <div class="comedy-detail"><p class="comedy-lead">Same desire to tell a story. Slightly less hiding behind a character.</p><p>I’ve performed stand-up for live audiences and participated in improv groups. I’m interested in character work and developing original comedy material.</p><a class="button outline" href="#contact">Comedy &amp; collaboration inquiries <span aria-hidden="true">↗</span></a></div>
+      </div>
+    </section>
 
-        <div class="about-grid">
-          <article class="card about-card">
-            <span class="card-number">01</span>
-            <h3>Performance</h3>
-            <p>
-              Film, commercial, theater, self-tapes, and stand-up. I’m especially drawn to comedy,
-              character-driven work, and projects with a strong point of view.
-            </p>
-          </article>
+    <section class="section advertising-section shell" id="work" aria-labelledby="advertising-title">
+      <div class="section-heading">
+        <div><p class="kicker">Strategy &amp; creative</p><h2 id="advertising-title">The <i>advertising.</i></h2></div>
+        <div><p>Advertising Management at Michigan State University, Business minor. Expected graduation May 2027.</p><a class="underlink" href="assets/docs/Professional-Resume.pdf?v=20261222" target="_blank" rel="noopener">Advertising résumé (PDF) ↗</a></div>
+      </div>
+      <div class="projects-grid">
+        <article class="project" id="verv">
+          <div class="project-visual verv-visual"><div class="visual-top"><b>VERV</b><span>Q4 pilot media plan</span></div><div class="visual-stat">$1M<span>Simulated media budget</span></div><div class="verv-metrics"><div><strong>61.8M</strong><span>Forecast impressions</span></div><div><strong>146,667</strong><span>Forecast clicks</span></div></div></div>
+          <div class="project-copy"><p class="kicker">Media planning · ADV 350 · June 2026</p><h3>VERV Beverages</h3><p>Allocated a simulated $1 million across eight channels, developed two personas and established contingency plans for a hypothetical Q4 pilot.</p><details><summary>Approach &amp; outcomes</summary><p>Proposed a channel mix, campaign KPIs and performance forecasts. The 61.8M impressions and 146,667 clicks are projections for the academic exercise, not actual campaign results.</p></details></div>
+        </article>
+        <article class="project" id="lululemon">
+          <div class="project-visual lulu-visual"><div class="visual-top"><b>lululemon</b><span>Consumer insight</span></div><p class="visual-title">Worth Every<br><i>Wear.</i></p><div class="bars" aria-label="Among seven full-time students, style and versatility averaged 4.29 out of 5 and value for price averaged 2.43 out of 5."><div><span>Style &amp; versatility <strong>4.29 / 5</strong></span><div class="bar-track"><div class="bar high"></div></div></div><div><span>Value for price <strong>2.43 / 5</strong></span><div class="bar-track"><div class="bar low"></div></div></div></div></div>
+          <div class="project-copy"><p class="kicker">Consumer research · ADV 342 · August 2026</p><h3>Worth Every Wear</h3><p>Surveyed 11 respondents; all identified price as a purchase barrier. Among seven full-time students, style and versatility outscored value for price by 1.86 points.</p><details><summary>Approach &amp; outcomes</summary><p>Turned this exploratory finding into a creative brief for TikTok and Instagram, showing how one product fits a student's entire day. This is a student campaign concept, not an official lululemon campaign.</p></details></div>
+        </article>
+        <article class="project" id="nike">
+          <div class="project-visual nike-visual"><div class="visual-top"><b>NIKE</b><span>Academic activation concept</span></div><div class="nike-type">BEAT YOUR<br><i>FUTURE</i><br>SELF<span>.</span></div><div class="visual-bottom">AI coaching <span>×</span> Wearable integration</div></div>
+          <div class="project-copy"><p class="kicker">Sports marketing · ADV 205 · April 2026</p><h3>Beat Your Future Self</h3><p>Collaborated in a five-person team on a Nike activation proposing AI-powered coaching and wearable integration. Contributed graphics, copy and the presentation.</p><details><summary>My contribution</summary><p>Helped develop the visual and written concept and presented the idea as part of the group. This was an academic proposal, not commissioned work for Nike.</p></details></div>
+        </article>
+        <article class="project" id="intel">
+          <div class="project-visual intel-visual"><div class="visual-top"><b>intel.</b><span>Web development</span></div><div class="intel-mock"><div class="mock-toolbar"><span></span><span></span><span></span></div><div class="mock-content"><span>GLOBAL CAREER ACCELERATOR</span><strong>Sustainability<br>through<br>technology.</strong><div class="mock-line"></div></div></div><div class="visual-bottom">Responsive design · Localization</div></div>
+          <div class="project-copy"><p class="kicker">Digital · Global Career Accelerator · Summer 2025</p><h3>Intel Sustainability Website</h3><p>Built a sustainability-themed website and localized it for international audiences using GitHub Pages as part of the Global Career Accelerator.</p><a class="underlink project-link" href="https://buechepreston.github.io/intel3.github.io/" target="_blank" rel="noopener">View published project ↗</a></div>
+        </article>
+      </div>
+      <div class="experience-strip"><h3>Where strategy meets real experience.</h3><p>Brand content with Faygo, product education and guest experience at lululemon, and customer-facing operations at Conrad’s Grill.</p></div>
+    </section>
 
-          <article class="card about-card">
-            <span class="card-number">02</span>
-            <h3>Creative</h3>
-            <p>
-              I study Advertising Management at Michigan State with a Business minor, with interests
-              in brand strategy, social content, entertainment marketing, and audience behavior.
-            </p>
-          </article>
-
-          <article class="card about-card">
-            <span class="card-number">03</span>
-            <h3>Building</h3>
-            <p>
-              I like taking ideas past the “that would be cool” stage. That includes original scripts,
-              digital projects, and products built around problems I’ve actually run into.
-            </p>
-          </article>
+    <section class="resources-section" id="links" aria-labelledby="resources-title">
+      <div class="shell">
+        <div class="section-heading"><div><p class="kicker">For casting &amp; hiring</p><h2 id="resources-title">The <i>essentials.</i></h2></div><p>Get straight to the materials you need.</p></div>
+        <div class="resource-grid">
+          <a class="resource" href="assets/docs/Acting-Resume.pdf?v=20261222" target="_blank" rel="noopener"><span class="resource-type">PDF · Casting</span><strong>Acting résumé</strong><span>Credits, training &amp; special skills</span><span class="resource-arrow" aria-hidden="true">↗</span></a>
+          <a class="resource" href="assets/docs/Professional-Resume.pdf?v=20261222" target="_blank" rel="noopener"><span class="resource-type">PDF · Hiring</span><strong>Advertising résumé</strong><span>Research, strategy &amp; professional experience</span><span class="resource-arrow" aria-hidden="true">↗</span></a>
+          <a class="resource" href="https://www.imdb.com/name/nm18472658/" target="_blank" rel="noopener"><span class="resource-type">Profile</span><strong>IMDb</strong><span>Screen credits</span><span class="resource-arrow" aria-hidden="true">↗</span></a>
         </div>
       </div>
     </section>
 
-    <section class="section performance-section" id="performance">
-      <div class="container">
-        <div class="section-head split-head">
-          <div>
-            <p class="eyebrow">Performance</p>
-            <h2>Actor snapshot.</h2>
-          </div>
-          <p class="section-intro">
-            Film, commercial, theater, comedy, and creator work, with a performance background that also
-            includes music and improvisation.
-          </p>
-        </div>
-
-        <div class="performance-grid">
-          <article class="card stats-card">
-            <p class="eyebrow">Stats</p>
-            <div class="stat-list">
-              <div><span>Height</span><strong>5'8"</strong></div>
-              <div><span>Hair</span><strong>Brown</strong></div>
-              <div><span>Eyes</span><strong>Blue</strong></div>
-            </div>
-            <a class="text-link" href="assets/docs/Acting-Resume.pdf" target="_blank" rel="noopener">View full acting resume ↗</a>
-          </article>
-
-          <article class="card credits-card">
-            <p class="eyebrow">Selected credits</p>
-            <div class="credit-row"><span>Faygo Soda Social Campaign</span><strong>Featured Talent</strong></div>
-            <div class="credit-row"><span>Bowl Alone</span><strong>Wolf</strong></div>
-            <div class="credit-row"><span>Batman Scene Recreation</span><strong>Batman</strong></div>
-            <div class="credit-row"><span>Diabolical Wintermoon Mysticism</span><strong>Supporting</strong></div>
-          </article>
-
-          <article class="card skills-card">
-            <p class="eyebrow">Special skills</p>
-            <div class="skill-cloud">
-              <span>Stand-Up Comedy</span><span>Improvisation</span><span>Piano</span><span>Guitar</span>
-              <span>Singing</span><span>Golf</span><span>Social Media Content</span>
-            </div>
-            <a class="text-link" href="https://www.imdb.com/name/nm18472658/" target="_blank" rel="noopener">Open IMDb profile ↗</a>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section-alt" id="work">
-      <div class="container">
-        <div class="section-head">
-          <p class="eyebrow">Selected work</p>
-          <h2>Screen, brand, and creative work.</h2>
-          <p>
-            A mix of acting, branded content, comedy, and independent creative projects.
-          </p>
-        </div>
-
-        <div class="project-grid">
-          <article class="project-card project-featured">
-            <div class="project-topline">
-              <span class="project-type">Film</span>
-              <span class="status">Screen acting</span>
-            </div>
-            <h3>Bowl Alone</h3>
-            <p>
-              Screen role as Wolf in a Tim Wilson Film production, with footage featured in my current demo reel.
-            </p>
-            <div class="project-tags">
-              <span>Film</span>
-              <span>Acting</span>
-              <span>Comedy</span>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <div class="project-topline">
-              <span class="project-type">Brand / Performance</span>
-              <span class="status">Campaign work</span>
-            </div>
-            <h3>Faygo</h3>
-            <p>
-              On-camera and social campaign experience for a Michigan brand, combining performance with short-form branded content.
-            </p>
-            <div class="project-tags">
-              <span>Commercial</span>
-              <span>Social</span>
-              <span>UGC</span>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <div class="project-topline">
-              <span class="project-type">Independent</span>
-              <span class="status">Creative work</span>
-            </div>
-            <h3>Passion Projects</h3>
-            <p>
-              Ongoing creative work across comedy, entertainment, storytelling, and digital media.
-            </p>
-            <div class="project-tags">
-              <span>Comedy</span>
-              <span>Storytelling</span>
-              <span>Creative</span>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="links">
-      <div class="container">
-        <div class="section-head">
-          <p class="eyebrow">Links</p>
-          <h2>The useful stuff.</h2>
-          <p>Resumes, profiles, and other evidence that I do in fact exist outside this website.</p>
-        </div>
-
-        <div class="link-grid">
-          <a class="card link-card" href="assets/docs/Acting-Resume.pdf" target="_blank" rel="noopener">
-            <span class="link-kicker">PDF</span>
-            <h3>Acting Resume</h3>
-            <p>Film, commercial, theater, training, and performance experience.</p>
-            <span class="arrow" aria-hidden="true">↗</span>
-          </a>
-
-          <a class="card link-card" href="assets/docs/Professional-Resume.pdf" target="_blank" rel="noopener">
-            <span class="link-kicker">PDF</span>
-            <h3>Professional Resume</h3>
-            <p>Advertising, work experience, education, and professional background.</p>
-            <span class="arrow" aria-hidden="true">↗</span>
-          </a>
-
-          <a class="card link-card" href="https://www.imdb.com/name/nm18472658/" target="_blank" rel="noopener">
-            <span class="link-kicker">Profile</span>
-            <h3>IMDb</h3>
-            <p>View my screen credits and IMDb profile.</p>
-            <span class="arrow" aria-hidden="true">↗</span>
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <section class="section contact-section" id="contact">
-      <div class="container">
-        <div class="contact-card">
-          <div>
-            <p class="eyebrow light">Contact</p>
-            <h2>Have a role, project, campaign, or idea?</h2>
-            <p>
-              I’m open to acting, comedy, UGC, creative, advertising, and collaborative opportunities.
-            </p>
-          </div>
-
-          <div class="contact-actions">
-            <a class="btn btn-light" href="mailto:Buechepreston@gmail.com">Email me</a>
-            <button class="btn btn-outline-light" id="copy-email-btn" type="button" data-email="Buechepreston@gmail.com">
-              Copy email
-            </button>
-            <p class="copy-status" id="copy-status" aria-live="polite"></p>
-          </div>
-        </div>
+    <section class="contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="shell contact-inner">
+        <div><p class="kicker">Contact</p><h2 id="contact-title">Let's <i>talk.</i></h2><p>Casting, comedy, advertising internships, creative collaborations or just a good idea.</p></div>
+        <div class="contact-actions"><a class="email-link" href="mailto:Buechepreston@gmail.com">Buechepreston@gmail.com <span aria-hidden="true">↗</span></a><div class="contact-buttons"><a class="button light" href="mailto:Buechepreston@gmail.com">Send an email ↗</a><button class="button light-outline" id="copy-email-btn" type="button" data-email="Buechepreston@gmail.com">Copy email</button></div><p id="copy-status" role="status" aria-live="polite"></p></div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container footer-row">
-      <p>© <span id="year"></span> Preston Bueche</p>
-      <p class="tiny">Built by hand. Mostly.</p>
-    </div>
-  </footer>
+  <footer class="site-footer"><div class="shell footer-inner"><p>© <span id="year">2026</span> Preston Bueche</p><p>Portfolio updated December 2026</p><a href="#top">Back to top ↑</a></div></footer>
 
-  <script src="interaction.js"></script>
+  <button class="back-top" id="back-top" type="button" aria-label="Back to top" title="Back to top" hidden>↑</button>
+
+  <dialog class="search-dialog" id="search-dialog" aria-labelledby="search-heading">
+    <div class="dialog-head"><h2 id="search-heading">Search portfolio</h2><button class="icon-button" id="search-close" type="button" aria-label="Close search">×</button></div>
+    <label class="search-label" for="search-input">Find a credit, project, résumé or section</label>
+    <input id="search-input" type="search" placeholder="Try “Faygo”, “Nike” or “résumé”" autocomplete="off">
+    <p id="search-count" class="search-count" role="status" aria-live="polite"></p>
+    <ul id="search-results"></ul>
+  </dialog>
 </body>
 </html>
